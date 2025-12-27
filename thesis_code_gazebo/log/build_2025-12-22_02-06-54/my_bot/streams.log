@@ -1,0 +1,35 @@
+[0.005s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/build/my_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_gazebo/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot
+[0.072s] -- The C compiler identification is GNU 11.4.0
+[0.134s] -- The CXX compiler identification is GNU 11.4.0
+[0.141s] -- Detecting C compiler ABI info
+[0.187s] -- Detecting C compiler ABI info - done
+[0.196s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.197s] -- Detecting C compile features
+[0.197s] -- Detecting C compile features - done
+[0.200s] -- Detecting CXX compiler ABI info
+[0.258s] -- Detecting CXX compiler ABI info - done
+[0.263s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.263s] -- Detecting CXX compile features
+[0.264s] -- Detecting CXX compile features - done
+[0.265s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.351s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.423s] [31mCMake Error at CMakeLists.txt:25 (find_package):
+[0.423s]   By not providing "Findament_lint_auto.cmake" in CMAKE_MODULE_PATH this
+[0.423s]   project has asked CMake to find a package configuration file provided by
+[0.423s]   "ament_lint_auto", but CMake did not find one.
+[0.423s] 
+[0.423s]   Could not find a package configuration file provided by "ament_lint_auto"
+[0.423s]   with any of the following names:
+[0.423s] 
+[0.423s]     ament_lint_autoConfig.cmake
+[0.423s]     ament_lint_auto-config.cmake
+[0.423s] 
+[0.423s]   Add the installation prefix of "ament_lint_auto" to CMAKE_PREFIX_PATH or
+[0.423s]   set "ament_lint_auto_DIR" to a directory containing one of the above files.
+[0.423s]   If "ament_lint_auto" provides a separate development package or SDK, be
+[0.423s]   sure it has been installed.
+[0.423s] 
+[0.424s] [0m
+[0.424s] -- Configuring incomplete, errors occurred!
+[0.424s] See also "/home/soroush/thesis_code/thesis_code_gazebo/build/my_bot/CMakeFiles/CMakeOutput.log".
+[0.430s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/build/my_bot' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_gazebo/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot

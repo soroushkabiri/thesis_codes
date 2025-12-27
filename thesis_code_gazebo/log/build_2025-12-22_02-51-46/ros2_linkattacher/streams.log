@@ -1,0 +1,104 @@
+[0.005s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher -- -j8 -l8
+[0.024s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.109s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.170s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[0.189s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.191s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.194s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.201s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.208s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.232s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.232s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.301s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.357s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.380s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.380s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.384s] -- Searching for dependencies of ignition-math6
+[0.385s] -- Looking for OGRE...
+[0.390s] -- Found Ogre Ghadamon (1.9.0)
+[0.390s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.396s] -- Looking for OGRE_Paging...
+[0.396s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.397s] -- Looking for OGRE_Terrain...
+[0.397s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.397s] -- Looking for OGRE_Property...
+[0.397s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.397s] -- Looking for OGRE_RTShaderSystem...
+[0.397s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.397s] -- Looking for OGRE_Volume...
+[0.397s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.397s] -- Looking for OGRE_Overlay...
+[0.397s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[0.494s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.494s] -- Looking for ignition-transport8 -- found version 8.2.1
+[0.494s] -- Searching for dependencies of ignition-transport8
+[0.508s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[0.516s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.520s] -- Checking for module 'libzmq >= 4'
+[0.529s] --   Found libzmq , version 4.3.4
+[0.555s] -- Checking for module 'uuid'
+[0.563s] --   Found uuid, version 2.37.2
+[0.585s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.585s] -- Searching for dependencies of ignition-msgs5
+[0.601s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.604s] -- Checking for module 'tinyxml2'
+[0.613s] --   Found tinyxml2, version 9.0.0
+[0.637s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.637s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.637s] -- Searching for dependencies of ignition-common3
+[0.637s] -- Looking for dlfcn.h - found
+[0.637s] -- Looking for libdl - found
+[0.646s] -- Searching for <ignition-common3> component [graphics]
+[0.646s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[0.646s] -- Searching for dependencies of ignition-common3-graphics
+[0.646s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.647s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[0.647s] -- Searching for dependencies of ignition-fuel_tools4
+[0.685s] -- Checking for module 'jsoncpp'
+[0.695s] --   Found jsoncpp, version 1.9.5
+[0.732s] -- Checking for module 'libzip'
+[0.745s] --   Found libzip, version 1.7.3
+[0.767s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.767s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.767s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.768s] -- Gazebo version: 11.10
+[0.769s] -- Found gazebo_msgs: 3.9.0 (/opt/ros/humble/share/gazebo_msgs/cmake)
+[0.806s] -- Found linkattacher_msgs: 0.0.0 (/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake)
+[0.825s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.826s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.827s] -- Configured cppcheck include dirs: /home/soroush/thesis_code/thesis_code_gazebo/src/IFRA_LinkAttacher/ros2_LinkAttacher/include
+[0.827s] -- Configured cppcheck exclude dirs and/or files: 
+[0.828s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.828s] -- Configured cpplint exclude dirs and/or files: 
+[0.828s] -- Added test 'lint_cmake' to check CMake code style
+[0.829s] -- Added test 'uncrustify' to check C / C++ code style
+[0.829s] -- Configured uncrustify additional arguments: 
+[0.830s] -- Added test 'xmllint' to check XML markup files
+[0.832s] -- Configuring done
+[0.859s] -- Generating done
+[0.863s] -- Build files have been written to: /home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher
+[0.884s] [35m[1mConsolidate compiler generated dependencies of target gazebo_link_attacher[0m
+[0.905s] [100%] Built target gazebo_link_attacher
+[0.913s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher' returned '0': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher -- -j8 -l8
+[0.915s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher
+[0.920s] -- Install configuration: ""
+[0.920s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/environment/library_path.sh
+[0.920s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/environment/library_path.dsv
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/lib/libgazebo_link_attacher.so
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ament_index/resource_index/package_run_dependencies/ros2_linkattacher
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ament_index/resource_index/parent_prefix_path/ros2_linkattacher
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/environment/ament_prefix_path.sh
+[0.921s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/environment/ament_prefix_path.dsv
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/environment/path.sh
+[0.921s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/environment/path.dsv
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/local_setup.bash
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/local_setup.sh
+[0.921s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/local_setup.zsh
+[0.921s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/local_setup.dsv
+[0.921s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/package.dsv
+[0.922s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ament_index/resource_index/packages/ros2_linkattacher
+[0.922s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/cmake/ament_cmake_export_libraries-extras.cmake
+[0.922s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/cmake/ros2_linkattacherConfig.cmake
+[0.922s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/cmake/ros2_linkattacherConfig-version.cmake
+[0.922s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/ros2_linkattacher/share/ros2_linkattacher/package.xml
+[0.924s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher' returned '0': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_gazebo/build/ros2_linkattacher

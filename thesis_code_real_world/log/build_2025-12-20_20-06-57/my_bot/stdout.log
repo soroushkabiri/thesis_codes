@@ -1,0 +1,14 @@
+-- Install configuration: ""
+-- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config
+-- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/param_depth_to_laser.yaml
+-- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description
+-- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_imu_rect_obj.xacro
+-- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj.xacro
+-- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/inertial_macros.xacro
+-- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_depth_camera_rect_obj.xacro
+-- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj.urdf.xacro
+-- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_camera_rect_obj.xacro
+-- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_lidar_rect_obj.xacro
+-- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch
+-- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/depth_to_lidar.launch.py
+-- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/launch_actual_robot.launch.py

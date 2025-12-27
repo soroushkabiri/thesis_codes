@@ -1,0 +1,35 @@
+[0.573s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/src/comp_pkg': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/install.log --single-version-externally-managed install_data
+[0.735s] running egg_info
+[0.736s] writing ../../build/comp_pkg/comp_pkg.egg-info/PKG-INFO
+[0.736s] writing dependency_links to ../../build/comp_pkg/comp_pkg.egg-info/dependency_links.txt
+[0.736s] writing entry points to ../../build/comp_pkg/comp_pkg.egg-info/entry_points.txt
+[0.736s] writing requirements to ../../build/comp_pkg/comp_pkg.egg-info/requires.txt
+[0.736s] writing top-level names to ../../build/comp_pkg/comp_pkg.egg-info/top_level.txt
+[0.738s] reading manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.738s] writing manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.738s] running build
+[0.739s] running build_py
+[0.739s] running install
+[0.739s] running install_lib
+[0.740s] running install_data
+[0.740s] running install_egg_info
+[0.742s] removing '/home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.742s] Copying ../../build/comp_pkg/comp_pkg.egg-info to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info
+[0.743s] running install_scripts
+[0.760s] Installing bag_plotter script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.760s] Installing bag_recorder script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.760s] Installing catch_waypoints script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.760s] Installing compute_closest_obstacle script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.760s] Installing consensus_tester script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.760s] Installing fuzzy_planner script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.760s] Installing gazebo_to_odom script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.760s] Installing global_path_manager script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] Installing imu_yaw_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] Installing initial_align_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] Installing laser_relay script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] Installing pub_des_vel_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] Installing repub_kinect script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] Installing state_consensus_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] Installing test_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.761s] writing list of installed files to '/home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/install.log'
+[0.778s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/src/comp_pkg' returned '0': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/install.log --single-version-externally-managed install_data

@@ -1,0 +1,44 @@
+[0.716s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/src/imu_pkg': PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_pkg build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/install.log --single-version-externally-managed install_data
+[0.878s] running egg_info
+[0.878s] creating ../../build/imu_pkg/imu_pkg.egg-info
+[0.879s] writing ../../build/imu_pkg/imu_pkg.egg-info/PKG-INFO
+[0.879s] writing dependency_links to ../../build/imu_pkg/imu_pkg.egg-info/dependency_links.txt
+[0.879s] writing entry points to ../../build/imu_pkg/imu_pkg.egg-info/entry_points.txt
+[0.879s] writing requirements to ../../build/imu_pkg/imu_pkg.egg-info/requires.txt
+[0.879s] writing top-level names to ../../build/imu_pkg/imu_pkg.egg-info/top_level.txt
+[0.879s] writing manifest file '../../build/imu_pkg/imu_pkg.egg-info/SOURCES.txt'
+[0.881s] reading manifest file '../../build/imu_pkg/imu_pkg.egg-info/SOURCES.txt'
+[0.881s] writing manifest file '../../build/imu_pkg/imu_pkg.egg-info/SOURCES.txt'
+[0.881s] running build
+[0.881s] running build_py
+[0.881s] creating /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build
+[0.882s] creating /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib
+[0.882s] creating /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib/imu_pkg
+[0.882s] copying imu_pkg/__init__.py -> /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib/imu_pkg
+[0.882s] copying imu_pkg/orientation_publisher.py -> /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib/imu_pkg
+[0.882s] copying imu_pkg/madgwick_to_yaw.py -> /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib/imu_pkg
+[0.882s] running install
+[0.882s] running install_lib
+[0.882s] creating /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg
+[0.882s] copying /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib/imu_pkg/__init__.py -> /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg
+[0.883s] copying /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib/imu_pkg/orientation_publisher.py -> /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg
+[0.883s] copying /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build/lib/imu_pkg/madgwick_to_yaw.py -> /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg
+[0.883s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg/__init__.py to __init__.cpython-310.pyc
+[0.883s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg/orientation_publisher.py to orientation_publisher.cpython-310.pyc
+[0.884s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg/madgwick_to_yaw.py to madgwick_to_yaw.cpython-310.pyc
+[0.884s] running install_data
+[0.884s] creating /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/share/ament_index
+[0.885s] creating /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/share/ament_index/resource_index
+[0.885s] creating /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/share/ament_index/resource_index/packages
+[0.885s] copying resource/imu_pkg -> /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/share/ament_index/resource_index/packages
+[0.885s] copying package.xml -> /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/share/imu_pkg
+[0.885s] creating /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/share/imu_pkg/launch
+[0.885s] copying launch/imu_orientation.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/share/imu_pkg/launch
+[0.885s] running install_egg_info
+[0.886s] Copying ../../build/imu_pkg/imu_pkg.egg-info to /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages/imu_pkg-0.0.0-py3.10.egg-info
+[0.886s] running install_scripts
+[0.901s] Installing catch_mag_data script to /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/imu_pkg
+[0.901s] Installing madgwick_to_yaw script to /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/imu_pkg
+[0.901s] Installing orientation_publisher script to /home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/imu_pkg
+[0.901s] writing list of installed files to '/home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/install.log'
+[0.927s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/src/imu_pkg' returned '0': PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_pkg build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/imu_pkg/install.log --single-version-externally-managed install_data

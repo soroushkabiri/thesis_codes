@@ -1,0 +1,17 @@
+[console_scripts]
+bag_plotter = comp_pkg.bag_plotter:main
+bag_recorder = comp_pkg.bag_recorder:main
+catch_waypoints = comp_pkg.catch_waypoints:main
+compute_closest_obstacle = comp_pkg.compute_closest_obstacle:main
+consensus_tester = comp_pkg.consensus_tester:main
+fuzzy_planner = comp_pkg.fuzzy_planner:main
+gazebo_to_odom = comp_pkg.gazebo_to_odom:main
+global_path_manager = comp_pkg.global_path_manager:main
+imu_yaw_node = comp_pkg.imu_yaw_node:main
+initial_align_node = comp_pkg.initial_allignment_node:main
+laser_relay = comp_pkg.laser_relay:main
+pub_des_vel_node = comp_pkg.pub_des_vel_node:main
+repub_kinect = comp_pkg.repub_kinect:main
+state_consensus_node = comp_pkg.state_consensus_node:main
+test_node = comp_pkg.test_node:main
+

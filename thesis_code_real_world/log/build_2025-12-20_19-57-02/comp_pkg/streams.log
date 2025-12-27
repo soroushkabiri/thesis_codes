@@ -1,0 +1,98 @@
+[0.505s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/src/comp_pkg': PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/install.log --single-version-externally-managed install_data
+[0.660s] running egg_info
+[0.660s] creating ../../build/comp_pkg/comp_pkg.egg-info
+[0.660s] writing ../../build/comp_pkg/comp_pkg.egg-info/PKG-INFO
+[0.660s] writing dependency_links to ../../build/comp_pkg/comp_pkg.egg-info/dependency_links.txt
+[0.660s] writing entry points to ../../build/comp_pkg/comp_pkg.egg-info/entry_points.txt
+[0.660s] writing requirements to ../../build/comp_pkg/comp_pkg.egg-info/requires.txt
+[0.660s] writing top-level names to ../../build/comp_pkg/comp_pkg.egg-info/top_level.txt
+[0.661s] writing manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.662s] reading manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.662s] writing manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.662s] running build
+[0.662s] running build_py
+[0.662s] creating /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build
+[0.663s] creating /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib
+[0.663s] creating /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/__init__.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/initial_allignment_node.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/pub_des_vel_node.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/repub_kinect.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/make_timestamp_rgb_for_rtab_odom.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/compute_closest_obstacle.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/state_consensus_node.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/consensus_tester.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/laser_relay.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/imu_yaw_node.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/catch_waypoints.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/bag_recorder.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.663s] copying comp_pkg/gazebo_to_odom.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.664s] copying comp_pkg/global_path_manager.py -> /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg
+[0.664s] running install
+[0.664s] running install_lib
+[0.664s] creating /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.664s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/__init__.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/initial_allignment_node.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/pub_des_vel_node.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/repub_kinect.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/make_timestamp_rgb_for_rtab_odom.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/compute_closest_obstacle.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/state_consensus_node.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/consensus_tester.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/laser_relay.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/imu_yaw_node.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/catch_waypoints.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/bag_recorder.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/gazebo_to_odom.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.665s] copying /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build/lib/comp_pkg/global_path_manager.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.666s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/__init__.py to __init__.cpython-310.pyc
+[0.666s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/initial_allignment_node.py to initial_allignment_node.cpython-310.pyc
+[0.666s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/pub_des_vel_node.py to pub_des_vel_node.cpython-310.pyc
+[0.667s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/repub_kinect.py to repub_kinect.cpython-310.pyc
+[0.667s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/make_timestamp_rgb_for_rtab_odom.py to make_timestamp_rgb_for_rtab_odom.cpython-310.pyc
+[0.668s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/fuzzy_planner.py to fuzzy_planner.cpython-310.pyc
+[0.669s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/compute_closest_obstacle.py to compute_closest_obstacle.cpython-310.pyc
+[0.670s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/state_consensus_node.py to state_consensus_node.cpython-310.pyc
+[0.671s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/consensus_tester.py to consensus_tester.cpython-310.pyc
+[0.671s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/laser_relay.py to laser_relay.cpython-310.pyc
+[0.672s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/bag_plotter.py to bag_plotter.cpython-310.pyc
+[0.672s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/imu_yaw_node.py to imu_yaw_node.cpython-310.pyc
+[0.673s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/catch_waypoints.py to catch_waypoints.cpython-310.pyc
+[0.673s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/bag_recorder.py to bag_recorder.cpython-310.pyc
+[0.673s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/gazebo_to_odom.py to gazebo_to_odom.cpython-310.pyc
+[0.673s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/global_path_manager.py to global_path_manager.cpython-310.pyc
+[0.674s] running install_data
+[0.674s] creating /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/ament_index
+[0.674s] creating /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/ament_index/resource_index
+[0.674s] creating /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/ament_index/resource_index/packages
+[0.674s] copying resource/comp_pkg -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/ament_index/resource_index/packages
+[0.674s] copying package.xml -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/comp_pkg
+[0.674s] creating /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/comp_pkg/launch
+[0.674s] copying launch/imu_yaw.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/comp_pkg/launch
+[0.674s] copying launch/velocity_publishing.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/comp_pkg/launch
+[0.674s] copying launch/nodes_before_nav2_slamtoolbox.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/share/comp_pkg/launch
+[0.674s] running install_egg_info
+[0.675s] Copying ../../build/comp_pkg/comp_pkg.egg-info to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info
+[0.676s] running install_scripts
+[0.689s] Installing bag_plotter script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.689s] Installing bag_recorder script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.689s] Installing catch_waypoints script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.689s] Installing compute_closest_obstacle script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.689s] Installing consensus_tester script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.689s] Installing fuzzy_planner script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.689s] Installing gazebo_to_odom script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.689s] Installing global_path_manager script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing imu_yaw_node script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing initial_align_node script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing laser_relay script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing make_timestamp_rgb_for_rtab_odom script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing pub_des_vel_node script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing repub_kinect script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing state_consensus_node script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] Installing test_node script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.690s] writing list of installed files to '/home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/install.log'
+[0.710s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/src/comp_pkg' returned '0': PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/install.log --single-version-externally-managed install_data

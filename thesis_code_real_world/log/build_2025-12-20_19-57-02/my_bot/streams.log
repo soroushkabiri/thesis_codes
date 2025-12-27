@@ -1,0 +1,128 @@
+[0.012s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_real_world/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_real_world/install/my_bot
+[0.193s] -- The C compiler identification is GNU 11.4.0
+[0.193s] -- The CXX compiler identification is GNU 11.4.0
+[0.193s] -- Detecting C compiler ABI info
+[0.193s] -- Detecting C compiler ABI info - done
+[0.193s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.193s] -- Detecting C compile features
+[0.193s] -- Detecting C compile features - done
+[0.193s] -- Detecting CXX compiler ABI info
+[0.201s] -- Detecting CXX compiler ABI info - done
+[0.206s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.206s] -- Detecting CXX compile features
+[0.206s] -- Detecting CXX compile features - done
+[0.208s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.298s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.359s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.446s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.449s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.450s] -- Added test 'lint_cmake' to check CMake code style
+[0.450s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.452s] -- Added test 'xmllint' to check XML markup files
+[0.453s] -- Configuring done
+[0.455s] -- Generating done
+[0.457s] -- Build files have been written to: /home/soroush/thesis_code/thesis_code_real_world/build/my_bot
+[0.461s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_real_world/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_real_world/install/my_bot
+[0.463s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_real_world/build/my_bot -- -j8 -l8
+[0.489s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_real_world/build/my_bot -- -j8 -l8
+[0.496s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_real_world/build/my_bot
+[0.500s] -- Install configuration: ""
+[0.500s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/actual_mapper_params_online_async_corr.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/joystick.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/empty.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/nav2_params_actual_robot.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/my_controllers.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/mapper_params_online_async_corr.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/nav2_params.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/param_depth_to_laser.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/twist_mux.yaml
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_camera_corr_rect_obj.xacro
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_lidar_corr_rect_obj.xacro
+[0.501s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/connection_joint.sdf
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/inertial_macros.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_depth_camera_corr_rect_obj.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/camera_corr_rect_obj.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/depth_camera.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/imu_corr_rect_obj.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/imu_corr.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/robot_corr.urdf.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/gazebo_control_corr.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/dynamic_obs_core_corr.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/rect_obj_core_corr.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj_core_corr.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj_corr.urdf.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/dynamic_obs_corr.urdf.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/camera_corr.xacro
+[0.502s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/ros2_control.xacro
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/rect_obj_corr.urdf.xacro
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_imu_corr_rect_obj.xacro
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/lidar_corr_rect_obj.xacro
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/robot_core_corr.xacro
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/lidar_corr.xacro
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/localization_launch.py
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/localization_only_launch.py
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/ekf_actual.launch.py
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/launch_sim_multi_corr_with_dynamic_obstacle.launch.py
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/launch_sim_multi_corr.launch.py
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/depth_to_lidar.launch.py
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/joystick.launch.py
+[0.503s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/navigation_launch.py
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/actual_online_async_launch.py
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/connect_robots.launch.py
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/online_async_launch.py
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/nav2_only.launch.py
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/launch_actual_robot.launch.py
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/empty.world
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/models_extracted
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/models_extracted/ground_plane.sdf
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/models_extracted/cafe_table.sdf
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/world4.world
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/world5.world
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/world2.world
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/world3.world
+[0.504s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/world1.world
+[0.505s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/worlds/base.world
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_camera_corr_rect_obj.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_lidar_corr_rect_obj.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/connection_joint.sdf
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/inertial_macros.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_depth_camera_corr_rect_obj.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/camera_corr_rect_obj.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/depth_camera.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/imu_corr_rect_obj.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/imu_corr.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/robot_corr.urdf.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/gazebo_control_corr.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/dynamic_obs_core_corr.xacro
+[0.505s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/rect_obj_core_corr.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj_core_corr.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj_corr.urdf.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/dynamic_obs_corr.urdf.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/camera_corr.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/ros2_control.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/rect_obj_corr.urdf.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_imu_corr_rect_obj.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/lidar_corr_rect_obj.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/robot_core_corr.xacro
+[0.506s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/lidar_corr.xacro
+[0.506s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/ament_index/resource_index/package_run_dependencies/my_bot
+[0.506s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/ament_index/resource_index/parent_prefix_path/my_bot
+[0.506s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/environment/ament_prefix_path.sh
+[0.506s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/environment/ament_prefix_path.dsv
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/environment/path.sh
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/environment/path.dsv
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/local_setup.bash
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/local_setup.sh
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/local_setup.zsh
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/local_setup.dsv
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/package.dsv
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/ament_index/resource_index/packages/my_bot
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/cmake/my_botConfig.cmake
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/cmake/my_botConfig-version.cmake
+[0.507s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/package.xml
+[0.508s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_real_world/build/my_bot

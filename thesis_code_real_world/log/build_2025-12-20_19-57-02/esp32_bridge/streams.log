@@ -1,0 +1,101 @@
+[0.718s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/src/esp32_bridge': PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/esp32_bridge build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/install.log --single-version-externally-managed install_data
+[0.880s] running egg_info
+[0.880s] creating ../../build/esp32_bridge/esp32_bridge.egg-info
+[0.880s] writing ../../build/esp32_bridge/esp32_bridge.egg-info/PKG-INFO
+[0.881s] writing dependency_links to ../../build/esp32_bridge/esp32_bridge.egg-info/dependency_links.txt
+[0.881s] writing entry points to ../../build/esp32_bridge/esp32_bridge.egg-info/entry_points.txt
+[0.881s] writing requirements to ../../build/esp32_bridge/esp32_bridge.egg-info/requires.txt
+[0.881s] writing top-level names to ../../build/esp32_bridge/esp32_bridge.egg-info/top_level.txt
+[0.881s] writing manifest file '../../build/esp32_bridge/esp32_bridge.egg-info/SOURCES.txt'
+[0.882s] reading manifest file '../../build/esp32_bridge/esp32_bridge.egg-info/SOURCES.txt'
+[0.883s] writing manifest file '../../build/esp32_bridge/esp32_bridge.egg-info/SOURCES.txt'
+[0.883s] running build
+[0.883s] running build_py
+[0.883s] creating /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build
+[0.883s] creating /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib
+[0.883s] creating /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.883s] copying esp32_bridge/web_command.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.883s] copying esp32_bridge/esp32_pwm_test.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.883s] copying esp32_bridge/__init__.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.883s] copying esp32_bridge/esp32_better_pid.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/esp32_teleop_bridge.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/map_data.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/waypoint_planner.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/pub_des_vel_node.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/map_localization_node.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/compute_closest_obstacle.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/joy_flip_test.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.884s] copying esp32_bridge/state_consensus_node.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.885s] copying esp32_bridge/temp.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.885s] copying esp32_bridge/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.885s] copying esp32_bridge/yaw_degree_from_odom.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.885s] copying esp32_bridge/bag_recorder.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+[0.885s] running install
+[0.885s] running install_lib
+[0.886s] creating /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.886s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/web_command.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.886s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/esp32_pwm_test.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.886s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/__init__.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.886s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/esp32_better_pid.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.886s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/esp32_teleop_bridge.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/map_data.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/waypoint_planner.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/pub_des_vel_node.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/map_localization_node.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/compute_closest_obstacle.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/joy_flip_test.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/state_consensus_node.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/temp.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.887s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/yaw_degree_from_odom.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.888s] copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/bag_recorder.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+[0.888s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/web_command.py to web_command.cpython-310.pyc
+[0.889s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/esp32_pwm_test.py to esp32_pwm_test.cpython-310.pyc
+[0.889s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/__init__.py to __init__.cpython-310.pyc
+[0.890s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/esp32_better_pid.py to esp32_better_pid.cpython-310.pyc
+[0.890s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/esp32_teleop_bridge.py to esp32_teleop_bridge.cpython-310.pyc
+[0.891s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/map_data.py to map_data.cpython-310.pyc
+[0.892s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/waypoint_planner.py to waypoint_planner.cpython-310.pyc
+[0.893s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/pub_des_vel_node.py to pub_des_vel_node.cpython-310.pyc
+[0.894s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/map_localization_node.py to map_localization_node.cpython-310.pyc
+[0.894s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/fuzzy_planner.py to fuzzy_planner.cpython-310.pyc
+[0.897s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/compute_closest_obstacle.py to compute_closest_obstacle.cpython-310.pyc
+[0.897s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/joy_flip_test.py to joy_flip_test.cpython-310.pyc
+[0.898s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/state_consensus_node.py to state_consensus_node.cpython-310.pyc
+[0.898s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/temp.py to temp.cpython-310.pyc
+[0.902s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/bag_plotter.py to bag_plotter.cpython-310.pyc
+[0.902s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/yaw_degree_from_odom.py to yaw_degree_from_odom.cpython-310.pyc
+[0.903s] byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/bag_recorder.py to bag_recorder.cpython-310.pyc
+[0.903s] running install_data
+[0.903s] creating /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/ament_index
+[0.903s] creating /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/ament_index/resource_index
+[0.903s] creating /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/ament_index/resource_index/packages
+[0.903s] copying resource/esp32_bridge -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/ament_index/resource_index/packages
+[0.903s] copying package.xml -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/esp32_bridge
+[0.903s] creating /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/esp32_bridge/launch
+[0.904s] copying launch/esp32_bringup.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/esp32_bridge/launch
+[0.904s] copying launch/imu_yaw.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/esp32_bridge/launch
+[0.904s] copying launch/esp32_pwm_initial.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/esp32_bridge/launch
+[0.904s] copying launch/esp32_better_pid.launch.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/share/esp32_bridge/launch
+[0.904s] running install_egg_info
+[0.906s] Copying ../../build/esp32_bridge/esp32_bridge.egg-info to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge-0.0.0-py3.10.egg-info
+[0.906s] running install_scripts
+[0.922s] Installing bag_plotter script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.922s] Installing bag_recorder script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.922s] Installing compute_closest_obstacle script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.922s] Installing esp32_better_pid script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.922s] Installing esp32_pwm_test script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.922s] Installing esp32_teleop_bridge script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.922s] Installing fuzzy_planner script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing map_data script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing map_localization_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing pub_des_vel_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing state_consensus_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing test_joy_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing waypoint_planner script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing web_command script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] Installing yaw_degree_from_odom script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+[0.923s] writing list of installed files to '/home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/install.log'
+[0.951s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/src/esp32_bridge' returned '0': PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/esp32_bridge build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/install.log --single-version-externally-managed install_data

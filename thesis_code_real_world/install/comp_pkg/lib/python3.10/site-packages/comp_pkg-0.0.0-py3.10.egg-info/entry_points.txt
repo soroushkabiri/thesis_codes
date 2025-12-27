@@ -1,0 +1,3 @@
+[console_scripts]
+make_timestamp_rgb_for_rtab_odom = comp_pkg.make_timestamp_rgb_for_rtab_odom:main
+

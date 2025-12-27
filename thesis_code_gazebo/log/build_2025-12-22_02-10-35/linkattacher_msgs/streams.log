@@ -1,0 +1,253 @@
+[0.007s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_gazebo/src/IFRA_LinkAttacher/linkattacher_msgs -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs
+[0.015s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.099s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.170s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.173s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.179s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.215s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.385s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.504s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.650s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.662s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.664s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.680s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.680s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.680s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.680s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.691s] -- Found PythonExtra: .so  
+[0.713s] -- Configuring done
+[0.731s] -- Generating done
+[0.738s] -- Build files have been written to: /home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs
+[0.748s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_gazebo/src/IFRA_LinkAttacher/linkattacher_msgs -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs
+[0.749s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs -- -j8 -l8
+[0.775s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.782s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.787s] [  5%] Built target ament_cmake_python_copy_linkattacher_msgs
+[0.942s] running egg_info
+[0.943s] creating linkattacher_msgs.egg-info
+[0.943s] writing linkattacher_msgs.egg-info/PKG-INFO
+[0.943s] writing dependency_links to linkattacher_msgs.egg-info/dependency_links.txt
+[0.943s] writing top-level names to linkattacher_msgs.egg-info/top_level.txt
+[0.943s] writing manifest file 'linkattacher_msgs.egg-info/SOURCES.txt'
+[0.945s] reading manifest file 'linkattacher_msgs.egg-info/SOURCES.txt'
+[0.945s] writing manifest file 'linkattacher_msgs.egg-info/SOURCES.txt'
+[0.975s] [  5%] Built target ament_cmake_python_build_linkattacher_msgs_egg
+[1.145s] [  7%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_generator_c.dir/rosidl_generator_c/linkattacher_msgs/srv/detail/attach_link__functions.c.o[0m
+[1.146s] [ 10%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_generator_c.dir/rosidl_generator_c/linkattacher_msgs/srv/detail/detach_link__functions.c.o[0m
+[1.149s] [ 10%] Built target linkattacher_msgs__cpp
+[1.157s] [ 15%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.157s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.158s] [ 17%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.215s] [ 20%] [32m[1mLinking C shared library liblinkattacher_msgs__rosidl_generator_c.so[0m
+[1.251s] [ 20%] Built target linkattacher_msgs__rosidl_generator_c
+[1.262s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.262s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.262s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.495s] [ 30%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/linkattacher_msgs/srv/detail/dds_fastrtps/detach_link__type_support.cpp.o[0m
+[1.495s] [ 33%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/linkattacher_msgs/srv/detail/dds_fastrtps/attach_link__type_support.cpp.o[0m
+[1.564s] [ 35%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/linkattacher_msgs/srv/detail/detach_link__type_support.cpp.o[0m
+[1.564s] [ 38%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/linkattacher_msgs/srv/detail/attach_link__type_support.cpp.o[0m
+[1.572s] [ 41%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/linkattacher_msgs/srv/attach_link__type_support.cpp.o[0m
+[1.729s] [ 43%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/linkattacher_msgs/srv/detail/attach_link__type_support_c.cpp.o[0m
+[1.741s] [ 46%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/linkattacher_msgs/srv/attach_link__type_support.cpp.o[0m
+[1.780s] [ 48%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/linkattacher_msgs/srv/detach_link__type_support.cpp.o[0m
+[1.812s] [ 51%] [32m[1mLinking CXX shared library liblinkattacher_msgs__rosidl_typesupport_c.so[0m
+[1.817s] [ 53%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/linkattacher_msgs/srv/detail/attach_link__type_support.c.o[0m
+[1.861s] [ 56%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/linkattacher_msgs/srv/detail/detach_link__type_support.c.o[0m
+[1.866s] [ 58%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/linkattacher_msgs/srv/detach_link__type_support.cpp.o[0m
+[1.866s] [ 58%] Built target linkattacher_msgs__rosidl_typesupport_c
+[1.876s] [ 61%] [32mBuilding CXX object CMakeFiles/linkattacher_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/linkattacher_msgs/srv/detail/detach_link__type_support_c.cpp.o[0m
+[1.899s] [ 64%] [32m[1mLinking C shared library liblinkattacher_msgs__rosidl_typesupport_introspection_c.so[0m
+[1.931s] [ 64%] Built target linkattacher_msgs__rosidl_typesupport_introspection_c
+[2.000s] [ 66%] [32m[1mLinking CXX shared library liblinkattacher_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[2.015s] [ 69%] [32m[1mLinking CXX shared library liblinkattacher_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.058s] [ 69%] Built target linkattacher_msgs__rosidl_typesupport_introspection_cpp
+[2.107s] [ 69%] Built target linkattacher_msgs__rosidl_typesupport_fastrtps_cpp
+[2.122s] [ 71%] [32m[1mLinking CXX shared library liblinkattacher_msgs__rosidl_typesupport_cpp.so[0m
+[2.154s] [ 71%] Built target linkattacher_msgs__rosidl_typesupport_cpp
+[2.176s] [ 74%] [32m[1mLinking CXX shared library liblinkattacher_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[2.226s] [ 74%] Built target linkattacher_msgs__rosidl_typesupport_fastrtps_c
+[2.240s] [ 74%] Built target linkattacher_msgs
+[2.255s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.732s] [ 76%] Built target linkattacher_msgs__py
+[2.749s] [ 82%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_generator_py.dir/rosidl_generator_py/linkattacher_msgs/srv/_detach_link_s.c.o[0m
+[2.749s] [ 82%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_generator_py.dir/rosidl_generator_py/linkattacher_msgs/srv/_attach_link_s.c.o[0m
+[2.850s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/linkattacher_msgs/liblinkattacher_msgs__rosidl_generator_py.so[0m
+[2.877s] [ 84%] Built target linkattacher_msgs__rosidl_generator_py
+[2.891s] [ 92%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/linkattacher_msgs/_linkattacher_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.891s] [ 92%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/linkattacher_msgs/_linkattacher_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.891s] [ 92%] [32mBuilding C object CMakeFiles/linkattacher_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/linkattacher_msgs/_linkattacher_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[2.957s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.959s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.964s] [100%] [32m[1mLinking C shared library rosidl_generator_py/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.979s] [100%] Built target linkattacher_msgs__rosidl_typesupport_introspection_c__pyext
+[2.981s] [100%] Built target linkattacher_msgs__rosidl_typesupport_fastrtps_c__pyext
+[2.985s] [100%] Built target linkattacher_msgs__rosidl_typesupport_c__pyext
+[2.993s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs -- -j8 -l8
+[2.994s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs
+[2.999s] -- Install configuration: ""
+[2.999s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv
+[2.999s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/AttachLink.srv
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/DetachLink.srv
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/ament_index/resource_index/rosidl_interfaces/linkattacher_msgs
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/attach_link.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__struct.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__struct.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__functions.c
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__type_support.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__functions.c
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__functions.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__type_support.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__functions.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detach_link.h
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/library_path.sh
+[3.000s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/library_path.dsv
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_generator_c.so
+[3.001s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_generator_c.so" to ""
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__rosidl_typesupport_fastrtps_c.h
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__rosidl_typesupport_fastrtps_c.h
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_fastrtps_c.so
+[3.001s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv
+[3.001s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__type_support.c
+[3.001s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__type_support.c
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__rosidl_typesupport_introspection_c.h
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__rosidl_typesupport_introspection_c.h
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_introspection_c.so
+[3.002s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_introspection_c.so" to ""
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_c.so
+[3.002s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_c.so" to ""
+[3.002s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs
+[3.002s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.002s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detach_link.hpp
+[3.002s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__type_support.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__type_support.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__struct.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__builder.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__traits.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__builder.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__traits.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__struct.hpp
+[3.002s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/attach_link.hpp
+[3.003s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs
+[3.003s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.003s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv
+[3.003s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__rosidl_typesupport_fastrtps_cpp.hpp
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/dds_fastrtps
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__rosidl_typesupport_fastrtps_cpp.hpp
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.003s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.003s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs
+[3.003s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv
+[3.003s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__rosidl_typesupport_introspection_cpp.hpp
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/detach_link__type_support.cpp
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__type_support.cpp
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/include/linkattacher_msgs/linkattacher_msgs/srv/detail/attach_link__rosidl_typesupport_introspection_cpp.hpp
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_introspection_cpp.so
+[3.003s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[3.003s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_cpp.so
+[3.004s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_typesupport_cpp.so" to ""
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/pythonpath.sh
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/pythonpath.dsv
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs-0.0.0-py3.10.egg-info
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/__init__.py
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/_linkattacher_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/_linkattacher_msgs_s.ep.rosidl_typesupport_c.c
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/liblinkattacher_msgs__rosidl_generator_py.so
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/__init__.py
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/_attach_link_s.c
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/_detach_link.py
+[3.004s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/_attach_link.py
+[3.005s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/_detach_link_s.c
+[3.005s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.005s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/_linkattacher_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.028s] Listing '/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs'...
+[3.028s] Compiling '/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/__init__.py'...
+[3.028s] Listing '/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv'...
+[3.028s] Compiling '/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/__init__.py'...
+[3.028s] Compiling '/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/_attach_link.py'...
+[3.028s] Compiling '/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/srv/_detach_link.py'...
+[3.031s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.031s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.031s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.031s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.031s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.031s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/local/lib/python3.10/dist-packages/linkattacher_msgs/linkattacher_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.031s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_generator_py.so
+[3.032s] -- Set runtime path of "/home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/lib/liblinkattacher_msgs__rosidl_generator_py.so" to ""
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/AttachLink.idl
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/DetachLink.idl
+[3.032s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/AttachLink.srv
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/AttachLink_Request.msg
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/AttachLink_Response.msg
+[3.032s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/DetachLink.srv
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/DetachLink_Request.msg
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/srv/DetachLink_Response.msg
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/ament_index/resource_index/package_run_dependencies/linkattacher_msgs
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/ament_index/resource_index/parent_prefix_path/linkattacher_msgs
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/ament_prefix_path.sh
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/ament_prefix_path.dsv
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/path.sh
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/environment/path.dsv
+[3.032s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/local_setup.bash
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/local_setup.sh
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/local_setup.zsh
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/local_setup.dsv
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/package.dsv
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/ament_index/resource_index/packages/linkattacher_msgs
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_generator_cExport.cmake
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_generator_cExport-noconfig.cmake
+[3.033s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[3.034s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.034s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_introspection_cExport.cmake
+[3.034s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.034s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_cExport.cmake
+[3.034s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[3.034s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_generator_cppExport.cmake
+[3.034s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.035s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.035s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[3.035s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.035s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_cppExport.cmake
+[3.035s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[3.035s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_generator_pyExport.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/export_linkattacher_msgs__rosidl_generator_pyExport-noconfig.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/rosidl_cmake-extras.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.036s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgsConfig.cmake
+[3.037s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/cmake/linkattacher_msgsConfig-version.cmake
+[3.037s] -- Installing: /home/soroush/thesis_code/thesis_code_gazebo/install/linkattacher_msgs/share/linkattacher_msgs/package.xml
+[3.038s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_gazebo/build/linkattacher_msgs

@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:46 (file):
+  file INSTALL cannot find
+  "/home/soroush/thesis_code/thesis_code_real_world/src/my_bot/worlds": No
+  such file or directory.
+
+[0m

@@ -1,0 +1,211 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro"  >
+
+    <xacro:macro name="rect_obj" params="prefix">
+
+
+    <xacro:include filename="inertial_macros.xacro"/>
+    
+    <material name="white">
+        <color rgba="1 1 1 1" />
+    </material>
+
+    <material name="orange">
+        <color rgba="1 0.3 0.1 1" />
+    </material>
+
+
+    <material name="blue">
+        <color rgba="0.2 0.2 1 1" />
+    </material>
+
+
+    <material name="red">
+        <color rgba="1 0 0 1" />
+    </material>
+
+
+    
+    <material name="black">
+        <color rgba="0 0 0 1" />
+    </material>
+
+    <!-- Base link:  center of rect at the bottom plane-->
+    <link name="${prefix}base_link">
+
+    </link>
+
+    <!-- Base_Footprint Link-->
+
+    <joint name="${prefix}base_footprint_joint" type="fixed">
+        <parent link="${prefix}base_link" />
+        <child link="${prefix}base_footprint" />
+        <origin xyz= '0 0 0' rpy="0 0 0"/>
+    </joint>
+    <link name="${prefix}base_footprint">
+    </link>
+
+    <!-- chassi link: same as base link-->
+    <joint name="${prefix}chassis_joint" type="fixed">
+        <parent link="${prefix}base_link" />
+        <child link="${prefix}chassis" />
+        <origin xyz= '0 0 0'/>
+    </joint>
+
+    <link name="${prefix}chassis">
+        <visual>
+            <origin xyz="0 0 0.08" />
+            <geometry>
+                <box size="0.5 0.5 0.16"/>
+            </geometry>
+            <material name="white" />
+        </visual>
+        <collision>
+            <origin xyz="0 0 0.08" />
+            <geometry>
+                <box size="0.5 0.5 0.16"/>
+            </geometry>
+        </collision>
+        <xacro:inertial_box mass="1.0" x="0.5" y="0.5" z="0.16">
+            <origin xyz="0 0 0.08" rpy="0 0 0"/>
+        </xacro:inertial_box>
+    </link>
+
+    <gazebo reference="${prefix}chassis">
+        <material>Gazebo/White</material>
+    </gazebo>
+
+    <!-- caster wheel link front right-->
+     
+    <joint name="${prefix}caster_wheel_joint_fr" type="fixed">
+        <parent link="${prefix}chassis"/>
+        <child link="${prefix}caster_wheel_fr"/>
+        <origin xyz="0.2 -0.2 0"/>
+    </joint>
+
+    <link name="${prefix}caster_wheel_fr">
+        <visual>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+        </collision>
+        <xacro:inertial_sphere mass="0.1" radius="0.05">
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </xacro:inertial_sphere>
+    </link>
+
+    <gazebo reference="${prefix}caster_wheel_fr">
+        <material>Gazebo/Black</material>
+        <mu1 value="0.1"/>
+        <mu2 value="0.1"/>
+
+    </gazebo>
+
+    <!-- caster wheel link front left-->
+     
+    <joint name="${prefix}caster_wheel_joint_fl" type="fixed">
+        <parent link="${prefix}chassis"/>
+        <child link="${prefix}caster_wheel_fl"/>
+        <origin xyz="0.2 0.2 0"/>
+    </joint>
+
+    <link name="${prefix}caster_wheel_fl">
+        <visual>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+        </collision>
+        <xacro:inertial_sphere mass="0.1" radius="0.05">
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </xacro:inertial_sphere>
+    </link>
+
+    <gazebo reference="${prefix}caster_wheel_fl">
+        <material>Gazebo/Black</material>
+        <mu1 value="0.1"/>
+        <mu2 value="0.1"/>
+
+    </gazebo>
+
+    <!-- caster wheel link back right-->
+     
+    <joint name="${prefix}caster_wheel_joint_br" type="fixed">
+        <parent link="${prefix}chassis"/>
+        <child link="${prefix}caster_wheel_br"/>
+        <origin xyz="-0.2 -0.2 0"/>
+    </joint>
+
+    <link name="${prefix}caster_wheel_br">
+        <visual>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+        </collision>
+        <xacro:inertial_sphere mass="0.1" radius="0.05">
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </xacro:inertial_sphere>
+    </link>
+
+    <gazebo reference="${prefix}caster_wheel_br">
+        <material>Gazebo/Black</material>
+        <mu1 value="0.1"/>
+        <mu2 value="0.1"/>
+
+    </gazebo>
+
+    <!-- caster wheel link back left-->
+     
+    <joint name="${prefix}caster_wheel_joint_bl" type="fixed">
+        <parent link="${prefix}chassis"/>
+        <child link="${prefix}caster_wheel_bl"/>
+        <origin xyz="-0.2 0.2 0"/>
+    </joint>
+
+    <link name="${prefix}caster_wheel_bl">
+        <visual>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <sphere radius="0.05"/>
+            </geometry>
+        </collision>
+        <xacro:inertial_sphere mass="0.1" radius="0.05">
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </xacro:inertial_sphere>
+    </link>
+
+    <gazebo reference="${prefix}caster_wheel_bl">
+        <material>Gazebo/Black</material>
+        <mu1 value="0.1"/>
+        <mu2 value="0.1"/>
+
+    </gazebo>
+
+
+
+
+    </xacro:macro>    
+
+</robot>

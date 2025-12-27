@@ -1,0 +1,22 @@
+[0.005s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/build/my_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_gazebo/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot
+[0.012s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.100s] [31mCMake Error at CMakeLists.txt:25 (find_package):
+[0.100s]   By not providing "Findament_lint_auto.cmake" in CMAKE_MODULE_PATH this
+[0.100s]   project has asked CMake to find a package configuration file provided by
+[0.100s]   "ament_lint_auto", but CMake did not find one.
+[0.100s] 
+[0.100s]   Could not find a package configuration file provided by "ament_lint_auto"
+[0.100s]   with any of the following names:
+[0.100s] 
+[0.100s]     ament_lint_autoConfig.cmake
+[0.100s]     ament_lint_auto-config.cmake
+[0.100s] 
+[0.100s]   Add the installation prefix of "ament_lint_auto" to CMAKE_PREFIX_PATH or
+[0.100s]   set "ament_lint_auto_DIR" to a directory containing one of the above files.
+[0.100s]   If "ament_lint_auto" provides a separate development package or SDK, be
+[0.100s]   sure it has been installed.
+[0.100s] 
+[0.100s] [0m
+[0.100s] -- Configuring incomplete, errors occurred!
+[0.100s] See also "/home/soroush/thesis_code/thesis_code_gazebo/build/my_bot/CMakeFiles/CMakeOutput.log".
+[0.102s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/build/my_bot' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/soroush/thesis_code/thesis_code_gazebo/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot

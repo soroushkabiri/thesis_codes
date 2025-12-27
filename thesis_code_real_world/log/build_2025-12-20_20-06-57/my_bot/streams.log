@@ -1,0 +1,24 @@
+[0.014s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_real_world/build/my_bot -- -j8 -l8
+[0.357s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --build /home/soroush/thesis_code/thesis_code_real_world/build/my_bot -- -j8 -l8
+[0.364s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_real_world/build/my_bot
+[0.369s] -- Install configuration: ""
+[0.369s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config
+[0.369s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/config/param_depth_to_laser.yaml
+[0.369s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description
+[0.369s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_imu_rect_obj.xacro
+[0.369s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj.xacro
+[0.369s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/inertial_macros.xacro
+[0.369s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_depth_camera_rect_obj.xacro
+[0.369s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_robot_rect_obj.urdf.xacro
+[0.369s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_camera_rect_obj.xacro
+[0.369s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/description/actual_lidar_rect_obj.xacro
+[0.369s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch
+[0.369s] -- Up-to-date: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/depth_to_lidar.launch.py
+[0.369s] -- Installing: /home/soroush/thesis_code/thesis_code_real_world/install/my_bot/share/my_bot/launch/launch_actual_robot.launch.py
+[0.369s] [31mCMake Error at cmake_install.cmake:46 (file):
+[0.369s]   file INSTALL cannot find
+[0.369s]   "/home/soroush/thesis_code/thesis_code_real_world/src/my_bot/worlds": No
+[0.370s]   such file or directory.
+[0.370s] 
+[0.370s] [0m
+[0.370s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/build/my_bot' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/imu_pkg:/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge:/opt/ros/humble /usr/bin/cmake --install /home/soroush/thesis_code/thesis_code_real_world/build/my_bot

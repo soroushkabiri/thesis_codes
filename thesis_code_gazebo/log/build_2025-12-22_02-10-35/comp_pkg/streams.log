@@ -1,0 +1,85 @@
+[0.451s] Invoking command in '/home/soroush/thesis_code/thesis_code_gazebo/src/comp_pkg': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/install.log --single-version-externally-managed install_data
+[0.616s] running egg_info
+[0.616s] creating ../../build/comp_pkg/comp_pkg.egg-info
+[0.616s] writing ../../build/comp_pkg/comp_pkg.egg-info/PKG-INFO
+[0.617s] writing dependency_links to ../../build/comp_pkg/comp_pkg.egg-info/dependency_links.txt
+[0.617s] writing entry points to ../../build/comp_pkg/comp_pkg.egg-info/entry_points.txt
+[0.617s] writing requirements to ../../build/comp_pkg/comp_pkg.egg-info/requires.txt
+[0.617s] writing top-level names to ../../build/comp_pkg/comp_pkg.egg-info/top_level.txt
+[0.617s] writing manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.618s] reading manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.619s] writing manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.619s] running build
+[0.619s] running build_py
+[0.619s] creating /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build
+[0.619s] creating /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib
+[0.619s] creating /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.619s] copying comp_pkg/__init__.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.619s] copying comp_pkg/pub_des_vel_node.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.619s] copying comp_pkg/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.619s] copying comp_pkg/compute_closest_obstacle.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.619s] copying comp_pkg/state_consensus_node.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.619s] copying comp_pkg/consensus_tester.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.619s] copying comp_pkg/laser_relay.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.620s] copying comp_pkg/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.620s] copying comp_pkg/imu_yaw_node.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.620s] copying comp_pkg/bag_recorder.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.620s] copying comp_pkg/gazebo_to_odom.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.620s] copying comp_pkg/global_path_manager.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+[0.620s] running install
+[0.620s] running install_lib
+[0.620s] creating /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.620s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/__init__.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.620s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/pub_des_vel_node.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/compute_closest_obstacle.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/state_consensus_node.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/consensus_tester.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/laser_relay.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/imu_yaw_node.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/bag_recorder.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/gazebo_to_odom.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/global_path_manager.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+[0.621s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/__init__.py to __init__.cpython-310.pyc
+[0.621s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/pub_des_vel_node.py to pub_des_vel_node.cpython-310.pyc
+[0.622s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/fuzzy_planner.py to fuzzy_planner.cpython-310.pyc
+[0.624s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/compute_closest_obstacle.py to compute_closest_obstacle.cpython-310.pyc
+[0.624s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/state_consensus_node.py to state_consensus_node.cpython-310.pyc
+[0.626s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/consensus_tester.py to consensus_tester.cpython-310.pyc
+[0.626s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/laser_relay.py to laser_relay.cpython-310.pyc
+[0.626s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/bag_plotter.py to bag_plotter.cpython-310.pyc
+[0.627s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/imu_yaw_node.py to imu_yaw_node.cpython-310.pyc
+[0.627s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/bag_recorder.py to bag_recorder.cpython-310.pyc
+[0.627s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/gazebo_to_odom.py to gazebo_to_odom.cpython-310.pyc
+[0.628s] byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/global_path_manager.py to global_path_manager.cpython-310.pyc
+[0.628s] running install_data
+[0.628s] creating /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/ament_index
+[0.628s] creating /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/ament_index/resource_index
+[0.628s] creating /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/ament_index/resource_index/packages
+[0.628s] copying resource/comp_pkg -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/ament_index/resource_index/packages
+[0.628s] copying package.xml -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/comp_pkg
+[0.628s] creating /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/comp_pkg/launch
+[0.628s] copying launch/imu_yaw.launch.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/comp_pkg/launch
+[0.628s] copying launch/velocity_publishing.launch.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/comp_pkg/launch
+[0.629s] copying launch/nodes_before_nav2_slamtoolbox.launch.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/share/comp_pkg/launch
+[0.629s] running install_egg_info
+[0.630s] Copying ../../build/comp_pkg/comp_pkg.egg-info to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info
+[0.630s] running install_scripts
+[0.644s] Installing bag_plotter script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.644s] Installing bag_recorder script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.644s] Installing catch_waypoints script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.644s] Installing compute_closest_obstacle script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.644s] Installing consensus_tester script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.644s] Installing fuzzy_planner script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.644s] Installing gazebo_to_odom script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing global_path_manager script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing imu_yaw_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing initial_align_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing laser_relay script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing pub_des_vel_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing repub_kinect script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing state_consensus_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] Installing test_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+[0.645s] writing list of installed files to '/home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/install.log'
+[0.663s] Invoked command in '/home/soroush/thesis_code/thesis_code_gazebo/src/comp_pkg' returned '0': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_gazebo/install/my_bot PYTHONPATH=/home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/install.log --single-version-externally-managed install_data

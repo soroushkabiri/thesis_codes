@@ -1,0 +1,6 @@
+source;share/comp_pkg/hook/pythonpath.ps1
+source;share/comp_pkg/hook/pythonpath.dsv
+source;share/comp_pkg/hook/pythonpath.sh
+source;share/comp_pkg/hook/ament_prefix_path.ps1
+source;share/comp_pkg/hook/ament_prefix_path.dsv
+source;share/comp_pkg/hook/ament_prefix_path.sh

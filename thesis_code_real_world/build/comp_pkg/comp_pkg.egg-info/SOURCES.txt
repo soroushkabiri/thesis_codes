@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/comp_pkg/comp_pkg.egg-info/PKG-INFO
+../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt
+../../build/comp_pkg/comp_pkg.egg-info/dependency_links.txt
+../../build/comp_pkg/comp_pkg.egg-info/entry_points.txt
+../../build/comp_pkg/comp_pkg.egg-info/requires.txt
+../../build/comp_pkg/comp_pkg.egg-info/top_level.txt
+../../build/comp_pkg/comp_pkg.egg-info/zip-safe
+comp_pkg/__init__.py
+comp_pkg/make_timestamp_rgb_for_rtab_odom.py
+resource/comp_pkg
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

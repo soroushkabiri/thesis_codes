@@ -1,0 +1,5 @@
+[console_scripts]
+catch_mag_data = imu_pkg.catch_mag_data:main
+madgwick_to_yaw = imu_pkg.madgwick_to_yaw:main
+orientation_publisher = imu_pkg.orientation_publisher:main
+

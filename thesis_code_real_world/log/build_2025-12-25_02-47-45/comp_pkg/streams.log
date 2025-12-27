@@ -1,0 +1,21 @@
+[0.537s] Invoking command in '/home/soroush/thesis_code/thesis_code_real_world/src/comp_pkg': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_real_world/install/my_bot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_real_world/install/my_bot PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/install.log --single-version-externally-managed install_data
+[0.700s] running egg_info
+[0.700s] writing ../../build/comp_pkg/comp_pkg.egg-info/PKG-INFO
+[0.700s] writing dependency_links to ../../build/comp_pkg/comp_pkg.egg-info/dependency_links.txt
+[0.700s] writing entry points to ../../build/comp_pkg/comp_pkg.egg-info/entry_points.txt
+[0.701s] writing requirements to ../../build/comp_pkg/comp_pkg.egg-info/requires.txt
+[0.701s] writing top-level names to ../../build/comp_pkg/comp_pkg.egg-info/top_level.txt
+[0.702s] reading manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.703s] writing manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+[0.703s] running build
+[0.703s] running build_py
+[0.704s] running install
+[0.704s] running install_lib
+[0.705s] running install_data
+[0.705s] running install_egg_info
+[0.707s] removing '/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.707s] Copying ../../build/comp_pkg/comp_pkg.egg-info to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info
+[0.708s] running install_scripts
+[0.725s] Installing make_timestamp_rgb_for_rtab_odom script to /home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/comp_pkg
+[0.725s] writing list of installed files to '/home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/install.log'
+[0.746s] Invoked command in '/home/soroush/thesis_code/thesis_code_real_world/src/comp_pkg' returned '0': AMENT_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_real_world/install/my_bot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/soroush/thesis_code/thesis_code_real_world/install/my_bot PYTHONPATH=/home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soroush/thesis_code/thesis_code_real_world/install/comp_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/comp_pkg build --build-base /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/build install --record /home/soroush/thesis_code/thesis_code_real_world/build/comp_pkg/install.log --single-version-externally-managed install_data

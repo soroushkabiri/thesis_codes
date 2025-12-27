@@ -1,0 +1,17 @@
+[console_scripts]
+bag_plotter = esp32_bridge.bag_plotter:main
+bag_recorder = esp32_bridge.bag_recorder:main
+compute_closest_obstacle = esp32_bridge.compute_closest_obstacle:main
+esp32_better_pid = esp32_bridge.esp32_better_pid:main
+esp32_pwm_test = esp32_bridge.esp32_pwm_test:main
+esp32_teleop_bridge = esp32_bridge.esp32_teleop_bridge:main
+fuzzy_planner = esp32_bridge.fuzzy_planner:main
+map_data = esp32_bridge.map_data:main
+map_localization_node = esp32_bridge.map_localization_node:main
+pub_des_vel_node = esp32_bridge.pub_des_vel_node:main
+state_consensus_node = esp32_bridge.state_consensus_node:main
+test_joy_node = esp32_bridge.joy_flip_test:main
+waypoint_planner = esp32_bridge.waypoint_planner:main
+web_command = esp32_bridge.web_command:main
+yaw_degree_from_odom = esp32_bridge.yaw_degree_from_odom:main
+
