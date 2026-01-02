@@ -1,0 +1,36 @@
+running egg_info
+writing ../../build/esp32_bridge/esp32_bridge.egg-info/PKG-INFO
+writing dependency_links to ../../build/esp32_bridge/esp32_bridge.egg-info/dependency_links.txt
+writing entry points to ../../build/esp32_bridge/esp32_bridge.egg-info/entry_points.txt
+writing requirements to ../../build/esp32_bridge/esp32_bridge.egg-info/requires.txt
+writing top-level names to ../../build/esp32_bridge/esp32_bridge.egg-info/top_level.txt
+reading manifest file '../../build/esp32_bridge/esp32_bridge.egg-info/SOURCES.txt'
+writing manifest file '../../build/esp32_bridge/esp32_bridge.egg-info/SOURCES.txt'
+running build
+running build_py
+copying esp32_bridge/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge
+running install
+running install_lib
+copying /home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/build/lib/esp32_bridge/bag_plotter.py -> /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge
+byte-compiling /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge/bag_plotter.py to bag_plotter.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/esp32_bridge/esp32_bridge.egg-info to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/python3.10/site-packages/esp32_bridge-0.0.0-py3.10.egg-info
+running install_scripts
+Installing bag_plotter script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing bag_recorder script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing compute_closest_obstacle script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing esp32_better_pid script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing esp32_pwm_test script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing esp32_teleop_bridge script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing fuzzy_planner script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing map_data script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing map_localization_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing pub_des_vel_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing state_consensus_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing test_joy_node script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing waypoint_planner script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing web_command script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+Installing yaw_degree_from_odom script to /home/soroush/thesis_code/thesis_code_real_world/install/esp32_bridge/lib/esp32_bridge
+writing list of installed files to '/home/soroush/thesis_code/thesis_code_real_world/build/esp32_bridge/install.log'

@@ -100,6 +100,7 @@ class XHatToCmdNode(Node):
 
         current_orientation=(current_orientation/180)*math.pi
         kp=10.5 #proportional gain
+
         diff = ((current_orientation - desired_orientation + math.pi) % (2*math.pi)) - math.pi
         angular_z = kp * diff
         # Optional: Limit maximum speed to avoid excessive rotation

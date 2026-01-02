@@ -11,6 +11,7 @@ import math
 from nav_msgs.msg import Odometry
 from nav_msgs.msg import Path
 from geometry_msgs.msg import PoseStamped
+import os
 
 # --- IEEE plotting style ---
 plt.rcParams.update({
@@ -28,8 +29,12 @@ class BagPlotter(Node):
         super().__init__('bag_plotter')
 
         # --- Path to your bag file ---
-        bag_path = "map_22/map_22_0.db3"
+        bag_path = "map_4_dynamic_obs_20260102_123014/map_4_dynamic_obs_20260102_123014_0.db3"
         self.get_logger().info(f"Loading bag: {bag_path}")
+        # --- Output directory for figures ---
+        output_dir = bag_path + "_pics"
+        os.makedirs(output_dir, exist_ok=True)
+
 
         # Open bag database
         con = sqlite3.connect(bag_path)
@@ -49,32 +54,22 @@ class BagPlotter(Node):
         # --- Create one figure with 2 subplots (stacked vertically) ---
         fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(7, 7), sharex=True, dpi=100)
 
-        # fig, axs = plt.subplots(6, 1, figsize=(8, 16), sharex=True, dpi=100)
-
-        # ax1, ax2, ax3, ax4, ax5, ax6 = axs
-
-
         # --- Subplot 1: leader cmd_vel vs follower v_hat ---
         leader_topic = "/robot0_0/cmd_vel"
         follower_vhat_topics = [
             "/robot0_1/v_hat",
             "/robot1_0/v_hat",
-            "/robot1_1/v_hat",
-        ]
+            "/robot1_1/v_hat",]
 
         # Leader (Twist)
         df_leader = self.load_twist(cur, leader_topic)
-        # if not df_leader.empty:
-        #     ax1.plot(df_leader["time"], df_leader["linear_x"], "k--", 
-        #             label="Leader desired V")
 
         if not df_leader.empty:
             ax1.plot(
                 df_leader["time"].to_numpy().flatten(),
                 df_leader["linear_x"].to_numpy().flatten(),
                 "k--", 
-                label="Leader desired V"
-            )
+                label="Leader desired V")
 
         for i, topic in enumerate(follower_vhat_topics, start=1):
             df = self.load_float(cur, topic)
@@ -82,8 +77,7 @@ class BagPlotter(Node):
                 ax1.plot(
                     df["time"].to_numpy().flatten(),
                     df["value"].to_numpy().flatten(),
-                    label=f"Follower {i} estimated V"
-                )
+                    label=f"Follower {i} estimated V")
 
         ax1.set_ylabel("Velocity (m/s)")
         ax1.set_title("Leader desired V vs Followers estimated V")
@@ -193,8 +187,6 @@ class BagPlotter(Node):
         plt.legend()
         plt.tight_layout()
 
-
-
         plt.figure(figsize=(7, 4), dpi=100)
         plt.title("Actual Angular Velocity (Odometry)")
 
@@ -210,11 +202,8 @@ class BagPlotter(Node):
         plt.legend()
         plt.tight_layout()
 
-
-
-
         plt.figure(figsize=(6, 6), dpi=100)
-        plt.title("2D Trajectories: Rectangular Object, Dynamic Obstacle, and Nav2 Path")
+        plt.title("2D Trajectories: Rectangular Object, Dynamic obs and Nav2 Path")
 
         # --- Rectangular object odometry ---
         df_rect = self.load_odom(cur, "/odom")
@@ -223,7 +212,7 @@ class BagPlotter(Node):
                 df_rect["x"],
                 df_rect["y"],
                 linewidth=2,
-                label="Rectangular Object"
+                label="Rectangular Object Position"
             )
             plt.scatter(df_rect["x"].iloc[0], df_rect["y"].iloc[0], marker="o")  # start
             plt.scatter(df_rect["x"].iloc[-1], df_rect["y"].iloc[-1], marker="x")  # end
@@ -236,7 +225,7 @@ class BagPlotter(Node):
                 df_dyn["y"],
                 linestyle="--",
                 linewidth=2,
-                label="Dynamic Obstacle"
+                label="Dynamic Obstacle Path"
             )
             plt.scatter(df_dyn["x"].iloc[0], df_dyn["y"].iloc[0], marker="o")
             plt.scatter(df_dyn["x"].iloc[-1], df_dyn["y"].iloc[-1], marker="x")
@@ -262,24 +251,42 @@ class BagPlotter(Node):
 
 
 
+        # linear velocity command
+        plt.figure(figsize=(7, 4), dpi=100)
+        plt.title("Linear Velocity Commands")
 
+        # Leader V from fuzzy planner
+        df_leader = self.load_twist(cur, "/cmd_vel_fuzzy")
+        if not df_leader.empty:
+            plt.plot(df_leader["time"], df_leader["linear_x"], "k--", label="Leader v_des")
 
+        # Followers V from cmd_vel
+        cmd_topics = [
+            "/robot0_1/cmd_vel",
+            "/robot1_0/cmd_vel",
+            "/robot1_1/cmd_vel",
+        ]
 
+        for i, topic in enumerate(cmd_topics, start=1):
+            df = self.load_twist(cur, topic)
+            if not df.empty:
+                plt.plot(df["time"], df["linear_x"], label=f"Follower {i} v_cmd")
 
-
-
-
-
-
-
-
-
+        plt.ylabel("v (m/s)")
+        plt.xlabel("Time (s)")
+        plt.grid(True)
+        plt.legend()
         plt.tight_layout()
 
-        # Save figure as high-resolution PNG
-        output_path = "bag_plot.png"      # you can also use .jpg or .tiff
-        plt.savefig(output_path, dpi=600)  # dpi=600 gives very high resolution
-        self.get_logger().info(f"Saved figure to {output_path}")
+
+        
+        # --- Save all open figures as SVG (dpi=600) ---
+        for i, fig_num in enumerate(plt.get_fignums(), start=1):
+            fig = plt.figure(fig_num)
+            save_path = os.path.join(output_dir, f"figure_{i}.svg")
+            fig.savefig(save_path, format="svg", dpi=600, bbox_inches="tight")
+
+        self.get_logger().info(f"Saved {len(plt.get_fignums())} figures to {output_dir}")
 
         plt.show()  # optional, if you still want to see it on screen
 
@@ -309,7 +316,6 @@ class BagPlotter(Node):
             ])
 
         return pd.DataFrame(data, columns=["time", "linear_x", "angular_z"])
-
 
     def load_float(self, cur, topic_name, radians=False, wrap360=False):
         """Load std_msgs/Float32 messages and align to global t0"""
@@ -359,8 +365,6 @@ class BagPlotter(Node):
 
         return pd.DataFrame(data, columns=["time", "x", "y", "v", "w"])
 
-
-
     def load_path(self, cur, topic_name):
         """Load nav_msgs/Path and extract x, y positions"""
         if topic_name not in self.topic_map:
@@ -383,8 +387,6 @@ class BagPlotter(Node):
                 y_list.append(pose.pose.position.y)
 
         return pd.DataFrame({"x": x_list, "y": y_list})
-
-
 
 
 

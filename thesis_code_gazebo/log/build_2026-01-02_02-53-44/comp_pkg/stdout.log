@@ -1,0 +1,36 @@
+running egg_info
+writing ../../build/comp_pkg/comp_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/comp_pkg/comp_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/comp_pkg/comp_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/comp_pkg/comp_pkg.egg-info/requires.txt
+writing top-level names to ../../build/comp_pkg/comp_pkg.egg-info/top_level.txt
+reading manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/comp_pkg/comp_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying comp_pkg/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg
+running install
+running install_lib
+copying /home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/build/lib/comp_pkg/fuzzy_planner.py -> /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg
+byte-compiling /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg/fuzzy_planner.py to fuzzy_planner.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/comp_pkg/comp_pkg.egg-info to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/python3.10/site-packages/comp_pkg-0.0.0-py3.10.egg-info
+running install_scripts
+Installing bag_plotter script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing bag_recorder script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing catch_waypoints script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing compute_closest_obstacle script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing consensus_tester script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing fuzzy_planner script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing gazebo_to_odom script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing global_path_manager script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing imu_yaw_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing initial_align_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing laser_relay script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing pub_des_vel_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing repub_kinect script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing state_consensus_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+Installing test_node script to /home/soroush/thesis_code/thesis_code_gazebo/install/comp_pkg/lib/comp_pkg
+writing list of installed files to '/home/soroush/thesis_code/thesis_code_gazebo/build/comp_pkg/install.log'

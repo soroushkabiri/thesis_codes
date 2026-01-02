@@ -42,8 +42,8 @@ class BagRecorderNode(Node):
 
         # Create a custom folder name with timestamp
         timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-        self.bag_name = "map_22"
-        #self.bag_name = f"map_gazebo_{timestamp}"
+        #self.bag_name = "map_3_static_obs"
+        self.bag_name = f"map_4_dynamic_obs_{timestamp}"
 
         # Command for ros2 bag record
         cmd = ["ros2", "bag", "record", "-o", self.bag_name] + self.topics

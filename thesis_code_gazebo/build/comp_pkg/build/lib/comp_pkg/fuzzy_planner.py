@@ -42,7 +42,7 @@ def Rec_mem(a,b,c,d):
     return e
 
 class FuzzyPathPlanner(Node):
-    def __init__(self, num_waypoints=1000,waypoint_tolerance=0.4):
+    def __init__(self, num_waypoints=1000,waypoint_tolerance=0.3):
         super().__init__('fuzzy_planner')
 
         self.planner_type='fuzzy'
@@ -103,11 +103,37 @@ class FuzzyPathPlanner(Node):
             self.get_logger().warn("Received empty path!")
             return
         # Downsample waypoints
+        # step = max(1, total // self.num_waypoints)
+        # points = [
+        #     (msg.poses[i].pose.position.x, msg.poses[i].pose.position.y)
+        #     for i in range(0, total, step)
+        # ][:self.num_waypoints]
+
+
+        # --- Downsample waypoints but force last TWO to be Nav2 final pose ---
         step = max(1, total // self.num_waypoints)
+
+        # Downsample normally from the beginning
+        indices = list(range(0, total, step))
+
+        # Always use Nav2's LAST pose for the final waypoint
+        final_idx = total - 1
+
+        # Remove any occurrence of the final index from earlier sampling
+        indices = [i for i in indices if i != final_idx]
+
+        # Truncate to leave space for TWO final points
+        indices = indices[: max(0, self.num_waypoints - 2)]
+
+        # Append final index TWICE
+        indices += [final_idx, final_idx]
+
         points = [
             (msg.poses[i].pose.position.x, msg.poses[i].pose.position.y)
-            for i in range(0, total, step)
-        ][:self.num_waypoints]
+            for i in indices
+        ]
+
+
 
         self.waypoints = np.array(points)
         
@@ -132,10 +158,7 @@ class FuzzyPathPlanner(Node):
         #   - index must be >= current index (forward direction)
         #   - distance must be > tolerance (not visited)
         candidate_indices = [
-            i for i in range(self.current_wp_index, len(self.waypoints))
-            #if dists[i] > self.waypoint_tolerance
-        ]
-
+            i for i in range(self.current_wp_index, len(self.waypoints))]
 
         if not candidate_indices:
             self.get_logger().info("Reached final waypoint.")
@@ -143,7 +166,6 @@ class FuzzyPathPlanner(Node):
             self.waypoints = None
             self.current_wp_index = 0
             return
-
 
         # Among candidate waypoints, choose the closest
         closest_i = min(candidate_indices, key=lambda i: dists[i])
@@ -154,16 +176,10 @@ class FuzzyPathPlanner(Node):
         # Choose next waypoint: closest_i + 1 (but clamp to last index)
         next_i = min(closest_i + 1, len(self.waypoints) - 1)
 
-        # if self.current_wp_index==len(self.waypoints):
-        #     self.current_way_point = self.waypoints[closest_i-1].reshape(1, 2)
-        # else:
-        #     self.current_way_point = self.waypoints[closest_i+1].reshape(1, 2)
-
         self.current_way_point = self.waypoints[next_i].reshape(1, 2)
 
         self.get_logger().info(
             f"New current waypoint index {closest_i}: {self.current_way_point}")
-
 
         if dists[-1]<=self.waypoint_tolerance:
             self.get_logger().info("Reached final waypoint.")
@@ -172,15 +188,6 @@ class FuzzyPathPlanner(Node):
             self.current_wp_index = 0
             self.goal_reached_pub.publish(Bool(data=True))  # notify manager
             return
-
-
-        # goal_position = self.waypoints[self.current_wp_index].reshape(1, 2)
-        # self.current_way_point = goal_position
-        # # Distance to current goal
-        # dist = np.linalg.norm(self.rect_obj_position - goal_position)
-        # # Move to next waypoint if close enough
-        # if dist <= self.waypoint_tolerance:
-        #     self.current_wp_index += 1
     
     def control_loop(self):
         # Update waypoint
@@ -329,8 +336,6 @@ class FuzzyPathPlanner(Node):
             
             F_rep_p +=(-p_relative / dist_relative)*d_2*1# we improvised this with a constant so effect of static obstacle be less
 
-
-
             # r_min_v=0.02
             # r_activate_v=1.0
             # d_1=0
@@ -450,7 +455,10 @@ class FuzzyPathPlanner(Node):
         #     v_d = (v_d / np.linalg.norm(v_d)) * self.max_v_leader
         # v_d =1* np.linalg.norm(v_d)
         # Angular velocity based on yaw error
-        kp=10.5 #proportional gain
+        #kp=10.5 #proportional gain
+        kp=1 #proportional gain
+
+
         diff = ((self.theta - theta_d + math.pi) % (2*math.pi)) - math.pi
 
         # derivative error
@@ -513,33 +521,11 @@ class FuzzyPathPlanner(Node):
         if abs(diff) < 0.1:  # 0.01 rad ~ 0.5 deg
             omega_d = 0.0
 
-
         return v, -omega_d 
-
-
-
-
-        # # Convert resultant force to velocity commands
-        # theta_d = np.arctan2(F_total[0][1], F_total[0][0])  # Desired heading angle. this is the angle of potential field force
-        # v_d = 1*(F_total / 20) # 20 is the number that have reached experimentally (need to be work on)
-        
-
-        # # Limit linear velocity
-        # if np.linalg.norm(v_d) > self.max_v_leader:
-        #     v_d = (v_d / np.linalg.norm(v_d)) * self.max_v_leader
-        # v_d =1* np.linalg.norm(v_d)
-        # # Angular velocity based on yaw error
-        # kp=10.5 #proportional gain
-        # diff = ((self.theta - theta_d + math.pi) % (2*math.pi)) - math.pi
-        # angular_z = kp * diff
-        # omega_d = np.sign(angular_z) * min(abs(angular_z), self.max_omega_leader)
-        # #self.get_logger().info(f" theta_d = {np.rad2deg(theta_d):.1f}, theta = {np.rad2deg(self.theta):.1f} °")
-        
-        # return v_d, -omega_d 
 
 def main(args=None):
     rclpy.init(args=args)
-    node = FuzzyPathPlanner(num_waypoints=40, waypoint_tolerance=0.3)  
+    node = FuzzyPathPlanner(num_waypoints=50, waypoint_tolerance=0.4)  
     rclpy.spin(node)
     node.destroy_node()
     rclpy.shutdown()

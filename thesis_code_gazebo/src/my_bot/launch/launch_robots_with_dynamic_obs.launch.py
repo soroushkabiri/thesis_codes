@@ -27,7 +27,7 @@ def generate_launch_description():
 
     leader_robot='robot0_0'
 
-    world = os.path.join(pkg_path, "worlds", "world3.world")
+    world = os.path.join(pkg_path, "worlds", "world4.world")
     base_world= os.path.join(pkg_path, "worlds", "base.world")
 
 

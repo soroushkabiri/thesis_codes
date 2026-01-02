@@ -24,7 +24,7 @@ def generate_launch_description():
     xacro_file_rect = os.path.join(pkg_path,'description','rect_obj.urdf.xacro')
     leader_robot='robot0_0'
 
-    world = os.path.join(pkg_path, "worlds", "world5.world")
+    world = os.path.join(pkg_path, "worlds", "world3.world")
     base_world= os.path.join(pkg_path, "worlds", "base.world")
 
     gzserver_cmd = IncludeLaunchDescription(
@@ -93,8 +93,8 @@ def generate_launch_description():
             #defining initial pose of robots
             #f
             if i==0 and j==0:
-                #x='-0.9'    
-                x='-3.9'    
+                x='-0.9'    
+                #x='-3.9'    
                 y='0'
                 yaw='3.14159'
                # yaw='2.8'
@@ -102,21 +102,21 @@ def generate_launch_description():
             #l
             elif i==0 and j==1:
                 x='0'
-                #y='-0.9'
-                y='-3.9'
+                y='-0.9'
+                #y='-3.9'
 
                 yaw='4.71238'
             #b
             elif i==1 and j==0:
-                #x='0.9'
-                x='3.9'
+                x='0.9'
+                #x='3.9'
                 y='0'
                 yaw='0'
             #r
             elif i==1 and j==1:
                 x='0'
-                #y='0.9'
-                y='3.9'
+                y='0.9'
+                #y='3.9'
                 yaw='1.570795'
                
             # Create spawn call

@@ -169,7 +169,7 @@ class BagPlotter(Node):
     def __init__(self):
         super().__init__('bag_plotter')
 
-        bag_path = "first_map_third_try/first_map_third_try_0.db3"
+        bag_path = "map_real_20251225_085421/map_real_20251225_085421_0.db3"
         self.get_logger().info(f"Loading bag: {bag_path}")
 
         con = sqlite3.connect(bag_path)
