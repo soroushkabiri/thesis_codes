@@ -37,7 +37,8 @@ To switch between worlds, update the world directory path in the script 6_launch
 
 An example of four robots transporting the rectangular object is shown below:
 
-[robot_urdf_gaz_mod.pdf](https://github.com/user-attachments/files/28903714/robot_urdf_gaz_mod.pdf)
+<img width="1242" height="613" alt="robot_urdf_gaz_mod" src="https://github.com/user-attachments/assets/14a7fd06-f76c-4288-9605-00eeeadcdded" />
+
 
 
 
