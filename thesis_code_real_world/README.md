@@ -66,6 +66,14 @@ actual_robot_localising_and_teleop.sh
 
 <img width="353" height="281" alt="rtab" src="https://github.com/user-attachments/assets/30759fac-e545-4667-8c41-12c1e91baee4" />
 
+
+<img width="995" height="715" alt="real_place" src="https://github.com/user-attachments/assets/602b1429-6ac7-4cdb-96b8-f68f52072fca" />
+
+<img width="771" height="720" alt="3d_map" src="https://github.com/user-attachments/assets/b454e70f-9420-4e65-b719-d7f857e49dee" />
+
+<img width="1603" height="637" alt="map_global_path" src="https://github.com/user-attachments/assets/72ed7249-cb47-4c87-a53b-5f1931387599" />
+
+
 ### codes on esp folder
 
 The esp folder contains:
