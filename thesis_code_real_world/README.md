@@ -18,6 +18,10 @@ Each robot uses:
 
 <img width="341" height="203" alt="diff_drive_real_robot" src="https://github.com/user-attachments/assets/6762cb2e-1928-416d-996b-be1ca8c37b60" />
 
+<img width="821" height="340" alt="real_wheel_explodedd_wheel_coupling_motor" src="https://github.com/user-attachments/assets/f01fabff-ee40-40c6-a8ba-95210cc0a94a" />
+
+
+
 ## rectangular object
 The rectangular object being transported is equipped with a Kinect depth camera, used for visual SLAM and visual odometry via the rtabmap package.
 
