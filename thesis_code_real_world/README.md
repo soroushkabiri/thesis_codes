@@ -20,12 +20,17 @@ Each robot uses:
 
 <img width="821" height="340" alt="real_wheel_explodedd_wheel_coupling_motor" src="https://github.com/user-attachments/assets/f01fabff-ee40-40c6-a8ba-95210cc0a94a" />
 
+<img width="870" height="648" alt="rout" src="https://github.com/user-attachments/assets/a0d2eeef-583a-4fb2-a1ff-93677e225f5d" />
+
+<img width="528" height="564" alt="g7" src="https://github.com/user-attachments/assets/d9d1e2d0-fdd5-4373-8853-ac3475a24771" />
 
 
 ## rectangular object
 The rectangular object being transported is equipped with a Kinect depth camera, used for visual SLAM and visual odometry via the rtabmap package.
 
 <img width="290" height="206" alt="rect_obj_real" src="https://github.com/user-attachments/assets/35f26d86-a5f2-4626-a83f-df752f1400ba" />
+
+
 
 ## ros2 packages
 ### imu_pkg
